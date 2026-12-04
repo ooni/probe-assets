@@ -2,8 +2,8 @@
 set -euxo pipefail
 
 # Variables you should set when updating:
-db_url=https://archive.org/download/ip2country-as/20261001-ip2country_as.mmdb.gz
-db_sha256=2cdad64d4f73e4021fc408045e1579751be69eee7191984bb8431968ac5e10fb
+db_url=https://archive.org/download/ip2country-as/20261201-ip2country_as.mmdb.gz
+db_sha256=235bca62536c6e88264f161bfa4b24ad89f5393f4418b5122bd17faf756687b0
 
 # Remove leftovers.
 rm -f ./assets/*.mmdb ./assets/*.mmdb.gz
